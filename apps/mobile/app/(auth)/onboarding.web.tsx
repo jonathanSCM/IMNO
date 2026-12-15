@@ -15,14 +15,14 @@ export default function OnboardingWeb() {
         {/* Background watermark: en mobile se ve gigante y cortado, mejor ocultarlo */}
         {IS_DESKTOP && (
           <View style={S.watermark} pointerEvents="none">
-            <Text style={S.watermarkText}>DIRECTO</Text>
+            <Text style={S.watermarkText}>Pro Shop</Text>
           </View>
         )}
 
         <View style={S.leftInner}>
           <View style={S.logoRow}>
             <Logo size={IS_DESKTOP ? 44 : 36} variant="white" />
-            <Text style={S.brand}>DIRECTO</Text>
+            <Text style={S.brand}>Pro Shop</Text>
           </View>
 
           <Text style={S.tagline}>COMPRA · VENDE · SIN INTERMEDIARIOS</Text>
@@ -60,7 +60,7 @@ export default function OnboardingWeb() {
             <Logo size={36} variant="blue" />
           </View>
 
-          <Text style={S.cardTitle}>Bienvenido a DIRECTO</Text>
+          <Text style={S.cardTitle}>Bienvenido a Pro Shop</Text>
           <Text style={S.cardSub}>
             La plataforma inmobiliaria sin comisiones de Bolivia
           </Text>
@@ -121,7 +121,7 @@ const S = StyleSheet.create({
     opacity: 0.08,
   },
   watermarkText: {
-    fontSize: 200,
+    fontSize: 150, whiteSpace: 'nowrap' as any,
     fontWeight: '900' as any,
     color: '#fff',
     letterSpacing: -8,

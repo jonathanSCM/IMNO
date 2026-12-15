@@ -217,7 +217,7 @@ function BuyerView() {
                       style={styles.waBtn}
                       onPress={() =>
                         Linking.openURL(
-                          `https://wa.me/${phone.replace(/\D/g, '')}?text=Hola, me interesa "${item.title}" en DIRECTO`,
+                          `https://wa.me/${phone.replace(/\D/g, '')}?text=Hola, me interesa "${item.title}" en Pro Shop`,
                         )
                       }
                     >

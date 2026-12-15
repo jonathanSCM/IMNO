@@ -286,7 +286,7 @@ export default function ProfileScreen() {
         color="#25D366"
         onPress={() =>
           Linking.openURL(
-            'https://wa.me/59170000000?text=Hola, necesito ayuda con DIRECTO',
+            'https://wa.me/59170000000?text=Hola, necesito ayuda con Pro Shop',
           )
         }
       />

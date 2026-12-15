@@ -170,7 +170,7 @@ export default function CompanyAdsScreen() {
         <View style={styles.card}>
           <Text style={styles.cardTitle}>Creá tu empresa</Text>
           <Text style={styles.cardHint}>
-            Con esto vas a poder subir tus propios anuncios (banners y popups) en DIRECTO.
+            Con esto vas a poder subir tus propios anuncios (banners y popups) en Pro Shop.
           </Text>
           <View style={styles.formGroup}>
             <Text style={styles.label}>Nombre de la empresa</Text>

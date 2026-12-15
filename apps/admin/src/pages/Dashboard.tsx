@@ -142,7 +142,7 @@ export default function Dashboard() {
       <div className="page-header">
         <div>
           <h1>Dashboard</h1>
-          <p className="subtitle">Resumen general de DIRECTO</p>
+          <p className="subtitle">Resumen general de Pro Shop</p>
         </div>
       </div>
 

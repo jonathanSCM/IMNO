@@ -165,7 +165,7 @@ export default function Support() {
 
   const whatsappUrl = (phone: string, name: string) => {
     if (!phone) return '';
-    return `https://wa.me/${phone.replace(/\D/g, '')}?text=${encodeURIComponent(`Hola ${name}, te contactamos desde DIRECTO.`)}`;
+    return `https://wa.me/${phone.replace(/\D/g, '')}?text=${encodeURIComponent(`Hola ${name}, te contactamos desde Pro Shop.`)}`;
   };
 
   // El contacto siempre es el del perfil (no se le pide al usuario en el formulario).

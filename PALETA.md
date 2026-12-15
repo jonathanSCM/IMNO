@@ -1,6 +1,6 @@
 # Paleta de colores
 
-Copia del sistema DIRECTO con una sola diferencia: la paleta (morado + menta). Funcionalidad, textos, fuentes y formas son los mismos.
+Pro Shop: mismo sistema que DIRECTO (misma API y base de datos), con otra marca: paleta morado + menta, ícono del rayo y nombre Pro Shop. Funcionalidad, textos, fuentes y formas son los mismos.
 
 | Uso | Color |
 |---|---|

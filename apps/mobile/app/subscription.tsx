@@ -316,7 +316,7 @@ export default function SubscriptionScreen() {
             <Ionicons name="ribbon-outline" size={48} color={Colors.gray[300]} />
             <Text style={styles.noSubTitle}>Sin suscripción</Text>
             <Text style={styles.noSubDesc}>
-              Necesitas una suscripción para publicar propiedades en DIRECTO
+              Necesitas una suscripción para publicar propiedades en Pro Shop
             </Text>
           </View>
         )}

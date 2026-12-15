@@ -20,7 +20,7 @@ export function Logo({ size = 36, variant = 'blue', showText = false }: LogoProp
       <Image source={source} style={{ width: size, height: size }} resizeMode="contain" />
       {showText && (
         <Text style={[styles.text, { color: textColor, fontSize: size * 0.55 }]}>
-          DIRECTO
+          Pro Shop
         </Text>
       )}
     </View>

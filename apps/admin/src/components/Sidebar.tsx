@@ -9,7 +9,7 @@ export default function Sidebar() {
   return (
     <aside className="sidebar">
       <div className="sidebar-logo">
-        <img src={logoInv} alt="DIRECTO" className="sidebar-logo-img" />
+        <img src={logoInv} alt="Pro Shop" className="sidebar-logo-img" />
       </div>
 
       <nav className="sidebar-nav">

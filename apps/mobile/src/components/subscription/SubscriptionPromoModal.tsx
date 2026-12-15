@@ -52,7 +52,7 @@ function noSubVariants(freeDays: number | null): Variant[] {
       icon: 'flash',
       badge: 'Oferta por tiempo limitado',
       title: '¡No te quedes fuera!',
-      subtitle: 'Publica tu propiedad hoy y llega a cientos de compradores en DIRECTO',
+      subtitle: 'Publica tu propiedad hoy y llega a cientos de compradores en Pro Shop',
       gradient: ['#7C3AED', '#4C1D95'],
       accent: '#7C3AED',
     },
@@ -74,7 +74,7 @@ function noSubVariants(freeDays: number | null): Variant[] {
     },
     {
       icon: 'star',
-      badge: 'Comunidad DIRECTO',
+      badge: 'Comunidad Pro Shop',
       title: 'Unite a cientos de propietarios',
       subtitle: 'Vendé o alquilá directo, sin comisiones de por medio',
       gradient: ['#6D28D9', '#4C1D95'],

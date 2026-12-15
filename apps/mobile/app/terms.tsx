@@ -15,15 +15,15 @@ const SECTIONS: Section[] = [
   {
     title: '1. Quiénes somos',
     body: [
-      'DIRECTO es una plataforma digital (aplicación móvil y sitio web) que conecta a propietarios de inmuebles con personas interesadas en comprar, alquilar o adquirir en anticrético una propiedad en Bolivia, permitiendo el contacto directo entre ambas partes sin intermediarios.',
+      'Pro Shop es una plataforma digital (aplicación móvil y sitio web) que conecta a propietarios de inmuebles con personas interesadas en comprar, alquilar o adquirir en anticrético una propiedad en Bolivia, permitiendo el contacto directo entre ambas partes sin intermediarios.',
       'Al crear una cuenta o usar la plataforma, aceptas estos Términos y Condiciones en su totalidad. Si no estás de acuerdo, no debes registrarte ni utilizar el servicio.',
     ],
   },
   {
-    title: '2. Qué es (y qué no es) DIRECTO',
+    title: '2. Qué es (y qué no es) Pro Shop',
     body: [
-      'DIRECTO es un tablón de anuncios: publicamos la información que cada propietario carga sobre su inmueble y facilitamos el contacto (llamada o WhatsApp) entre comprador/inquilino y propietario.',
-      'DIRECTO no es inmobiliaria, agente inmobiliario, corredor, garante ni parte de ninguna transacción, contrato de compraventa, alquiler o anticrético que se celebre entre usuarios. No verificamos la titularidad legal de los inmuebles ni intervenimos en la negociación, firma de contratos, pagos o entrega de las propiedades publicadas.',
+      'Pro Shop es un tablón de anuncios: publicamos la información que cada propietario carga sobre su inmueble y facilitamos el contacto (llamada o WhatsApp) entre comprador/inquilino y propietario.',
+      'Pro Shop no es inmobiliaria, agente inmobiliario, corredor, garante ni parte de ninguna transacción, contrato de compraventa, alquiler o anticrético que se celebre entre usuarios. No verificamos la titularidad legal de los inmuebles ni intervenimos en la negociación, firma de contratos, pagos o entrega de las propiedades publicadas.',
       'Cualquier acuerdo, pago o contrato que resulte del contacto entre usuarios es responsabilidad exclusiva de las partes involucradas. Recomendamos siempre verificar la documentación del inmueble y, ante dudas, asesorarte con un profesional (abogado, notario) antes de firmar o entregar dinero.',
     ],
   },
@@ -39,7 +39,7 @@ const SECTIONS: Section[] = [
     body: [
       'Si publicas un inmueble, declaras que la información (precio, ubicación, fotos, descripción, disponibilidad) es veraz y que contás con la facultad legal para ofrecerlo en venta, alquiler o anticrético.',
       'Está prohibido publicar propiedades que no existen, que no te pertenecen sin autorización del propietario, o contenido fraudulento, engañoso, discriminatorio, o que infrinja derechos de terceros.',
-      'Toda publicación queda sujeta a revisión y aprobación por el equipo de DIRECTO, y puede ser rechazada, pausada o eliminada si incumple estos Términos, sin perjuicio de otras medidas.',
+      'Toda publicación queda sujeta a revisión y aprobación por el equipo de Pro Shop, y puede ser rechazada, pausada o eliminada si incumple estos Términos, sin perjuicio de otras medidas.',
       'Publicar propiedades puede requerir una suscripción activa o el uso de la prueba gratuita disponible, según los planes vigentes en la app.',
     ],
   },
@@ -47,27 +47,27 @@ const SECTIONS: Section[] = [
     title: '5. Suscripciones y pagos',
     body: [
       'Algunos planes de publicación tienen costo, indicado en la app en bolivianos (BOB) antes de contratarlos. El pago se procesa mediante los métodos habilitados (actualmente, QR).',
-      'Las suscripciones se activan una vez confirmado el pago y tienen la duración indicada en el plan contratado. No garantizamos reembolsos salvo que la ley boliviana lo exija o que exista un error atribuible a DIRECTO.',
+      'Las suscripciones se activan una vez confirmado el pago y tienen la duración indicada en el plan contratado. No garantizamos reembolsos salvo que la ley boliviana lo exija o que exista un error atribuible a Pro Shop.',
     ],
   },
   {
     title: '6. Conducta de los usuarios',
     body: [
-      'Al usar DIRECTO te comprometés a: no publicar contenido ilegal, ofensivo, difamatorio o que viole derechos de terceros; no usar la plataforma para fines distintos a buscar o publicar inmuebles; no intentar vulnerar la seguridad de la app o extraer datos de forma masiva (scraping); y a tratar a otros usuarios con respeto en cualquier comunicación.',
+      'Al usar Pro Shop te comprometés a: no publicar contenido ilegal, ofensivo, difamatorio o que viole derechos de terceros; no usar la plataforma para fines distintos a buscar o publicar inmuebles; no intentar vulnerar la seguridad de la app o extraer datos de forma masiva (scraping); y a tratar a otros usuarios con respeto en cualquier comunicación.',
       'Podemos suspender o eliminar cuentas que incumplan lo anterior, con o sin aviso previo, según la gravedad de la infracción.',
     ],
   },
   {
     title: '7. Propiedad intelectual',
     body: [
-      'La marca DIRECTO, el logo, el diseño de la app y su código son propiedad de DIRECTO o de sus licenciantes. El contenido que publicás (fotos, descripciones) sigue siendo tuyo, pero nos otorgás una licencia para mostrarlo dentro de la plataforma con el fin de operar el servicio.',
+      'La marca Pro Shop, el logo, el diseño de la app y su código son propiedad de Pro Shop o de sus licenciantes. El contenido que publicás (fotos, descripciones) sigue siendo tuyo, pero nos otorgás una licencia para mostrarlo dentro de la plataforma con el fin de operar el servicio.',
     ],
   },
   {
     title: '8. Limitación de responsabilidad',
     body: [
-      'DIRECTO se ofrece "tal cual está". No garantizamos disponibilidad ininterrumpida del servicio, ni la exactitud de la información publicada por terceros, ni el resultado de ninguna negociación entre usuarios.',
-      'En la máxima medida permitida por la ley boliviana, DIRECTO no será responsable por daños directos o indirectos derivados del uso de la plataforma, de transacciones entre usuarios, o de información incorrecta publicada por terceros.',
+      'Pro Shop se ofrece "tal cual está". No garantizamos disponibilidad ininterrumpida del servicio, ni la exactitud de la información publicada por terceros, ni el resultado de ninguna negociación entre usuarios.',
+      'En la máxima medida permitida por la ley boliviana, Pro Shop no será responsable por daños directos o indirectos derivados del uso de la plataforma, de transacciones entre usuarios, o de información incorrecta publicada por terceros.',
     ],
   },
   {
@@ -79,7 +79,7 @@ const SECTIONS: Section[] = [
   {
     title: '10. Cambios a estos términos',
     body: [
-      'Podemos actualizar estos Términos y Condiciones para reflejar cambios en el servicio o en la normativa aplicable. Publicaremos la versión vigente en la app con la fecha de última actualización. El uso continuado de DIRECTO después de un cambio implica su aceptación.',
+      'Podemos actualizar estos Términos y Condiciones para reflejar cambios en el servicio o en la normativa aplicable. Publicaremos la versión vigente en la app con la fecha de última actualización. El uso continuado de Pro Shop después de un cambio implica su aceptación.',
     ],
   },
   {
@@ -122,7 +122,7 @@ export default function TermsScreen() {
         ))}
 
         <Text style={styles.footerNote}>
-          Al registrarte en DIRECTO confirmás que leíste y aceptás estos Términos y Condiciones.
+          Al registrarte en Pro Shop confirmás que leíste y aceptás estos Términos y Condiciones.
         </Text>
       </ScrollView>
     </View>

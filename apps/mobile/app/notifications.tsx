@@ -126,8 +126,8 @@ export default function NotificationsScreen() {
   const openWhatsApp = (phone: string, buyerName: string, propertyTitle?: string) => {
     const clean = phone.replace(/\D/g, '');
     const msg = propertyTitle
-      ? `Hola ${buyerName}, te escribo por tu solicitud de visita a "${propertyTitle}" en DIRECTO.`
-      : `Hola ${buyerName}, te contactamos desde DIRECTO.`;
+      ? `Hola ${buyerName}, te escribo por tu solicitud de visita a "${propertyTitle}" en Pro Shop.`
+      : `Hola ${buyerName}, te contactamos desde Pro Shop.`;
     Linking.openURL(`https://wa.me/${clean}?text=${encodeURIComponent(msg)}`);
   };
 

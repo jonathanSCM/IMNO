@@ -89,13 +89,13 @@ export default function RegisterWeb() {
       <View style={S.left}>
         {IS_DESKTOP && (
           <View style={S.watermark} pointerEvents="none">
-            <Text style={S.watermarkText}>DIRECTO</Text>
+            <Text style={S.watermarkText}>Pro Shop</Text>
           </View>
         )}
         <View style={S.leftInner}>
           <View style={S.logoRow}>
             <Logo size={IS_DESKTOP ? 40 : 32} variant="white" />
-            <Text style={S.brand}>DIRECTO</Text>
+            <Text style={S.brand}>Pro Shop</Text>
           </View>
           <Text style={S.tagline}>COMPRA · VENDE · SIN INTERMEDIARIOS</Text>
           <Text style={S.headline}>Únete a la{'\n'}comunidad.</Text>
@@ -245,7 +245,7 @@ export default function RegisterWeb() {
                   <Text style={S.termsLink} onPress={() => router.push('/terms')}>
                     Términos y Condiciones
                   </Text>{' '}
-                  de DIRECTO.
+                  de Pro Shop.
                 </Text>
               </TouchableOpacity>
             </View>
@@ -307,7 +307,7 @@ const S = StyleSheet.create({
   // Left
   left: { flex: IS_DESKTOP ? 1 : undefined, backgroundColor: BLUE, overflow: 'hidden' as any, position: 'relative' },
   watermark: { position: 'absolute', bottom: -60, right: -80, opacity: 0.07 },
-  watermarkText: { fontSize: 180, fontWeight: '900' as any, color: '#fff', letterSpacing: -6, userSelect: 'none' as any },
+  watermarkText: { fontSize: 140, whiteSpace: 'nowrap' as any, fontWeight: '900' as any, color: '#fff', letterSpacing: -6, userSelect: 'none' as any },
   leftInner: { flex: IS_DESKTOP ? 1 : undefined, justifyContent: 'center', paddingHorizontal: IS_DESKTOP ? 52 : 24, paddingVertical: IS_DESKTOP ? 60 : 28 },
   logoRow: { flexDirection: 'row', alignItems: 'center', gap: 12, marginBottom: IS_DESKTOP ? 24 : 14 },
   brand: { fontSize: IS_DESKTOP ? 26 : 20, fontWeight: '800', color: '#fff', letterSpacing: -0.5 },

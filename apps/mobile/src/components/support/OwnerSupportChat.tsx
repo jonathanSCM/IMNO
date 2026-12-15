@@ -146,7 +146,7 @@ function AssistantScreen({ visible, onClose }: { visible: boolean; onClose: () =
           <View style={[styles.header, floatingWeb && styles.webHeader]}>
             <View style={styles.headerLeft}>
               <View style={styles.botAvatar}><Ionicons name="headset" size={18} color={Colors.white} /></View>
-              <Text style={styles.headerTitle}>Asistente DIRECTO</Text>
+              <Text style={styles.headerTitle}>Asistente Pro Shop</Text>
             </View>
             <TouchableOpacity onPress={onClose} hitSlop={8}>
               <Ionicons name="close-circle" size={28} color="rgba(255,255,255,0.6)" />
@@ -173,7 +173,7 @@ function AssistantScreen({ visible, onClose }: { visible: boolean; onClose: () =
           <View style={styles.headerLeft}>
             <View style={styles.botAvatar}><Ionicons name="headset" size={18} color={Colors.white} /></View>
             <View>
-              <Text style={styles.headerTitle}>Asistente DIRECTO</Text>
+              <Text style={styles.headerTitle}>Asistente Pro Shop</Text>
               <View style={styles.onlineRow}>
                 <View style={styles.onlineDot} />
                 <Text style={styles.onlineText}>

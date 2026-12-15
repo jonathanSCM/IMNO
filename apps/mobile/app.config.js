@@ -1,6 +1,6 @@
 export default {
   expo: {
-    name: "DIRECTO",
+    name: "Pro Shop",
     slug: "directo",
     version: "1.0.0",
     orientation: "portrait",

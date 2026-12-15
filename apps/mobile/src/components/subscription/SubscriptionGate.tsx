@@ -42,7 +42,7 @@ export default function SubscriptionGate({ visible, onClose, reason = 'no_subscr
           <Text style={styles.subtitle}>
             {reason === 'limit_reached'
               ? 'Tu plan actual no permite más propiedades activas. Mejora tu plan para publicar más.'
-              : 'Necesitas una suscripción activa para publicar propiedades en DIRECTO.'}
+              : 'Necesitas una suscripción activa para publicar propiedades en Pro Shop.'}
           </Text>
 
           {sortedPlans.length > 0 && (

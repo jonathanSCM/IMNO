@@ -17,7 +17,7 @@ export const API_BASE_URL = envApiUrl;
 export const PUBLIC_WEB_URL =
   Platform.OS === 'web' && typeof window !== 'undefined' && /localhost|127\.0\.0\.1/.test(window.location.origin)
     ? window.location.origin
-    : 'https://directoapp.net';
+    : 'https://inmobiliaria.proshop.lat';
 
 // Google Places (autocompletado de calles/lugares en el buscador del mapa).
 // Sin default hardcodeado a propósito: se configura por variable de entorno

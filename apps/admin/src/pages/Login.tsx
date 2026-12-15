@@ -31,8 +31,8 @@ export default function Login() {
   return (
     <div className="login-page">
       <form className="login-card" onSubmit={handleSubmit}>
-        <img src="/logo-blue.png" alt="DIRECTO" className="login-logo-img" />
-        <h1>DIRECTO</h1>
+        <img src="/logo-blue.png" alt="Pro Shop" className="login-logo-img" />
+        <h1>Pro Shop</h1>
         <p>Panel de Administración</p>
 
         <div className="form-group">

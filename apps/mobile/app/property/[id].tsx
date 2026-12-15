@@ -161,7 +161,7 @@ export default function PropertyDetailScreen() {
   const onShare = async () => {
     const link = `${PUBLIC_WEB_URL}/property/${property.slug}`;
     await Share.share({
-      message: `${property.title} - ${formatPrice(property.price, property.currency)}\nVe esta propiedad en DIRECTO: ${link}`,
+      message: `${property.title} - ${formatPrice(property.price, property.currency)}\nVe esta propiedad en Pro Shop: ${link}`,
       url: link,
     });
   };
@@ -170,7 +170,7 @@ export default function PropertyDetailScreen() {
     if (!phone) return;
     api.post(`/properties/${property.id}/contact-click`).catch(() => {});
     Linking.openURL(
-      `https://wa.me/${phone.replace(/\D/g, '')}?text=Hola, me interesa "${property.title}" en DIRECTO. ¿Está disponible?`,
+      `https://wa.me/${phone.replace(/\D/g, '')}?text=Hola, me interesa "${property.title}" en Pro Shop. ¿Está disponible?`,
     );
   };
 

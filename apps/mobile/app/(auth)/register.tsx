@@ -200,7 +200,7 @@ export default function Register() {
               <Text style={styles.termsLink} onPress={() => router.push('/terms')}>
                 Términos y Condiciones
               </Text>
-              {'\n'}de DIRECTO.
+              {'\n'}de Pro Shop.
             </Text>
           </TouchableOpacity>
 
