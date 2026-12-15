@@ -19,7 +19,7 @@ export default {
     android: {
       adaptiveIcon: {
         foregroundImage: "./assets/adaptive-foreground.png",
-        backgroundColor: "#6D28D9",
+        backgroundColor: "#642390",
       },
       softwareKeyboardLayoutMode: "pan",
       package: "com.directo.app",
@@ -48,8 +48,8 @@ export default {
       [
         "expo-splash-screen",
         {
-          image: "./assets/logo-blue.png",
-          backgroundColor: "#6D28D9",
+          image: "./assets/splash-icon.png",
+          backgroundColor: "#642390",
           imageWidth: 200,
         },
       ],
