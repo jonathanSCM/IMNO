@@ -1,0 +1,37 @@
+{
+  "cli": {
+    "version": ">= 16.0.0",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "local-dev-apk": {
+      "credentialsSource": "local",
+      "android": {
+        "buildType": "apk"
+      },
+      "env": {
+        "EXPO_PUBLIC_API_URL": "http://10.0.2.2:3000/api",
+        "GOOGLE_MAPS_API_KEY": "AIzaSyCcTZm5Oszhtrq7_X3_LIh3mCSaOpckcAA"
+      }
+    },
+    "production-apk": {
+      "credentialsSource": "local",
+      "android": {
+        "buildType": "apk"
+      },
+      "env": {
+        "EXPO_PUBLIC_API_URL": "https://api.directoapp.net/api",
+        "GOOGLE_MAPS_API_KEY": "AIzaSyCcTZm5Oszhtrq7_X3_LIh3mCSaOpckcAA"
+      }
+    },
+    "production-aab": {
+      "android": {
+        "buildType": "app-bundle"
+      },
+      "env": {
+        "EXPO_PUBLIC_API_URL": "https://api.directoapp.net/api",
+        "GOOGLE_MAPS_API_KEY": "AIzaSyCcTZm5Oszhtrq7_X3_LIh3mCSaOpckcAA"
+      }
+    }
+  }
+}
